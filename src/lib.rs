@@ -12,6 +12,15 @@
 //! objects and serialization + deserialization of `Box<dyn Trait>` trait
 //! objects.
 //!
+//! You can choose the attribute according to the direction you need:
+//!
+//! - `#[typetag::serialize]` implements serialization of the trait object only.
+//! - `#[typetag::deserialize]` implements deserialization into a boxed trait object only.
+//! - `#[typetag::serde]` implements both.
+//!
+//! Use the same variant of the attribute on the trait definition and its impls.
+//! The examples below use `#[typetag::serde]` for both directions.
+//!
 //! Let's dive into the example and I'll explain some more below.
 //!
 //! <br>
